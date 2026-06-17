@@ -1,26 +1,26 @@
 body {
     font-family: Arial, sans-serif;
+    margin: 0;
 }
 
-h1 {
-    color: blue;
-}
-nav {
-    background: #222;
-    padding: 15px;
+header {
+    background: #1f2937;
+    color: white;
+    padding: 20px;
 }
 
 nav a {
     color: white;
-    margin-right: 15px;
     text-decoration: none;
+    margin-right: 20px;
 }
-section {
+
+.hero {
     text-align: center;
-    padding: 60px;
+    padding: 80px 20px;
 }
-.cursos {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
+
+button {
+    padding: 12px 24px;
+    cursor: pointer;
 }
