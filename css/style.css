@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: blue;
+}
+nav {
+    background: #222;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+section {
+    text-align: center;
+    padding: 60px;
+}
+.cursos {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
