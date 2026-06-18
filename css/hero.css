@@ -1,0 +1,23 @@
+.hero{
+
+    min-height:85vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.6),
+        rgba(0,0,0,.6)
+    ),
+    url("../images/hero.webp");
+
+    background-size:cover;
+    background-position:center;
+}

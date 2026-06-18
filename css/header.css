@@ -1,0 +1,12 @@
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:#0f172a;
+}
+
+nav{
+  display:flex;
+  gap:20px;
+}
