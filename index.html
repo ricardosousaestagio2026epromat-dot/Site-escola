@@ -2,15 +2,29 @@
 <html lang="pt">
 
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Saber é Fácil | Centro de Formação</title>
+    <title>
+        Saber é Fácil | Centro de Formação Profissional
+    </title>
 
     <meta name="description"
-        content="Centro de formação profissional com cursos certificados e desenvolvimento de competências.">
+        content="Centro de formação profissional com cursos de Excel, Programação, Marketing Digital e outras áreas.">
+
+    <meta name="keywords" content="formação, cursos, excel, programação, marketing, centro de formação">
+
+    <meta name="author" content="Ricardo Sousa">
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 </head>
 
 <body>
@@ -20,144 +34,123 @@
     <header>
 
         <div class="logo">
+<a href="index.html">
+            <img src="images/logo.png">
+</a>
 
-    <img
-        src="images/logo.png"
-        alt="Logo">
+        </div>
 
-</div>
-<div id="menuToggle">
-☰
-</div>
         <nav>
 
-            <a href="#inicio">Início</a>
+            <a href="index.html">Início</a>
 
-            <a href="#cursos">Cursos</a>
+            <a href="cursos.html">Cursos</a>
 
-            <a href="#sobre">Sobre</a>
-
-            <a href="#contacto">Contacto</a>
+            <a href="sobre.html">Sobre</a>
 
         </nav>
 
-        <a href="#contacto" class="header-btn">
-            Inscrever-se
+        <a href="#" class="header-btn">
+
+            Pré-inscrição
+
         </a>
 
     </header>
 
     <!-- HERO -->
 
-    <section id="inicio" class="hero">
+    <section class="hero">
 
-        <h1>
-            Formação para o Futuro
-        </h1>
+        <div class="hero-overlay"></div>
 
-        <p>
-            Desenvolve competências profissionais através de formação certificada e orientada para o mercado de
-            trabalho.
-        </p>
+        <div class="hero-content">
 
-        <div class="hero-buttons">
+            <h1>
+                FORMAÇÃO<br>
+                PROFISSIONAL
+            </h1>
 
-            <a href="#cursos" class="btn">
+            <p>
+                Cursos orientados para o futuro e para o mercado de trabalho.
+            </p>
+
+            <a href="cursos.html" class="hero-btn">
                 Ver Cursos
             </a>
 
-            <a href="#contacto" class="btn btn-secondary">
-                Contactar
-            </a>
-
         </div>
 
     </section>
+    <section class="cursos-home">
+        <div class="cursos-grid">
 
-    <!-- CURSOS -->
+            <div class="curso-card">
 
-    <section id="cursos" class="cursos">
+                <img src="images/Gestão Hoteleira e Alojamento.png" alt="Gestão Hoteleira e Alojamento">
 
-        <h2>
-            Cursos em Destaque
-        </h2>
+                <div class="overlay verde"></div>
 
-        <div class="cards">
+                <div class="curso-info">
 
-            <div class="card">
+                    <h3>Gestão Hoteleira e Alojamento</h3>
 
-                <h3>
-                    Excel
-                </h3>
+                </div>
 
-                <p>
-                    Domina folhas de cálculo, fórmulas e análise de dados.
-                </p>
-
-                <a href="#">
-                    Saber Mais
-                </a>
+                <a href="curso-gestao-hoteleira.html" class="curso-btn">→</a>
 
             </div>
 
-            <div class="card">
+            <div class="curso-card">
 
-                <h3>
-                    Programação Web
-                </h3>
+                <img src="images/Gestão Restauração e Bebidas.jpg" alt="Gestão Restauração e Bebidas">
 
-                <p>
-                    Aprende HTML, CSS e JavaScript do zero.
-                </p>
+                <div class="overlay azul"></div>
 
-                <a href="#">
-                    Saber Mais
-                </a>
+                <div class="curso-info">
+
+                    <h3>Gestão Restauração
+                        e Bebidas</h3>
+
+                </div>
+
+                <a href="curso-gestao-restauracao.html" class="curso-btn">→</a>
 
             </div>
 
-            <div class="card">
+            <div class="curso-card">
 
-                <h3>
-                    Marketing Digital
-                </h3>
+                <img src="images/Comercial Internacional.jpg" alt="Comercial Internacional">
 
-                <p>
-                    Redes sociais, anúncios online e estratégias digitais.
-                </p>
+                <div class="overlay roxo"></div>
 
-                <a href="#">
-                    Saber Mais
-                </a>
+                <div class="curso-info">
+
+                    <h3>Comercial Internacional</h3>
+
+                </div>
+
+                <a href="curso-comercial-internacional.html" class="curso-btn">→</a>
+
+            </div>
+            <div class="curso-card">
+
+                <img src="images/Gestão e Produção de Pastelaria.jpg" alt="Gestão e Produção de Pastelaria">
+
+                <div class="overlay rosa"></div>
+
+                <div class="curso-info">
+
+                    <h3>Gestão e Produção de Pastelaria</h3>
+
+                </div>
+
+                <a href="curso-gestao-producao-pastelaria.html" class="curso-btn">→</a>
 
             </div>
 
         </div>
-
     </section>
-
-    <!-- SOBRE -->
-
-    <section id="sobre" class="sobre">
-
-        <div class="sobre-texto">
-
-            <h2>
-                Sobre Nós
-            </h2>
-
-            <p>
-                Somos uma equipa diversa e multidisciplinar, com experiência nas áreas da educação, ciência, tecnologia e gestão, comprometida em promover o desenvolvimento de competências técnicas e comportamentais em pessoas, processos e organizações. Trabalhamos com foco no rigor, na inovação e no potencial de impacto real que a formação pode gerar.
-            </p>
-
-            <p>
-                Apostamos numa aprendizagem prática, moderna e alinhada com as necessidades do mercado.
-            </p>
-
-        </div>
-
-    </section>
-
     <!-- ESTATÍSTICAS -->
 
     <section class="estatisticas">
@@ -200,131 +193,178 @@
 
     <section class="testemunhos">
 
-        <h2>
-            O Que Dizem os Nossos Alunos
-        </h2>
+        <h2>O Que Dizem os Nossos Formandos</h2>
 
-        <div class="cards">
+        <div class="slider-container">
 
-            <div class="card">
+            <button class="slider-btn prev">
+                ❮
+            </button>
 
-                <p>
-                    ⭐⭐⭐⭐⭐
-                </p>
+            <div class="slider">
 
-                <p>
-                    Excelente formação e ótimos formadores.
-                </p>
+                <div class="slide active">
+
+                    <p>
+                        A formação permitiu-me adquirir competências
+                        essenciais para o meu crescimento profissional.
+                    </p>
+
+                    <h4>Ricardo Sousa</h4>
+
+                    <span>Curso de Excel</span>
+
+                </div>
+
+                <div class="slide">
+
+                    <p>
+                        Conteúdos atuais, formadores experientes
+                        e uma excelente organização.
+                    </p>
+
+                    <h4>Ana Martins</h4>
+
+                    <span>Curso de Programação</span>
+
+                </div>
+
+                <div class="slide">
+
+                    <p>
+                        Recomendo a quem procura formação prática
+                        e orientada para o mercado de trabalho.
+                    </p>
+
+                    <h4>João Silva</h4>
+
+                    <span>Marketing Digital</span>
+
+                </div>
 
             </div>
 
-            <div class="card">
-
-                <p>
-                    ⭐⭐⭐⭐⭐
-                </p>
-
-                <p>
-                    Aprendi competências que utilizo diariamente.
-                </p>
-
-            </div>
-
-            <div class="card">
-
-                <p>
-                    ⭐⭐⭐⭐⭐
-                </p>
-
-                <p>
-                    Recomendo a qualquer pessoa que queira evoluir profissionalmente.
-                </p>
-
-            </div>
+            <button class="slider-btn next">
+                ❯
+            </button>
 
         </div>
+
+        <div class="dots">
+
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+
+        </div>
+
+    </section>
 
     </section>
 
     <!-- PARCEIROS -->
 
-    <section class="parceiros">
 
-        <h2>
-            Parceiros
-        </h2>
 
-        <div class="logos">
+    <div class="logos">
 
-            <div class="logo-parceiro">Empresa A</div>
+        <img src="images/logoE.png" alt="LogoE">
 
-            <div class="logo-parceiro">Empresa B</div>
 
-            <div class="logo-parceiro">Empresa C</div>
 
-            <div class="logo-parceiro">Empresa D</div>
+        <img src="images/logo2.png" alt="Logo2">
 
-        </div>
+    </div>
 
     </section>
 
-    <!-- CONTACTO -->
-
-    <section id="contacto" class="contacto">
-
-        <h2>
-            Contacte-nos
-        </h2>
-
-        <form>
-
-            <input
-                type="text"
-                placeholder="Nome"
-                required>
-
-            <input
-                type="email"
-                placeholder="Email"
-                required>
-
-            <textarea
-                placeholder="Mensagem"
-                rows="5"
-                required></textarea>
-
-            <button type="submit">
-                Enviar Mensagem
-            </button>
-
-        </form>
-
-    </section>
 
     <!-- FOOTER -->
+    <footer class="footer">
 
-    <footer>
+        <div class="footer-container">
 
-        <div class="footer-content">
+            <div class="footer-col">
 
-            <h3>
-                Saber é Fácil
-            </h3>
+                <h3>Contatos</h3>
+<a href="tel:+351222080356">
+                <p>+351 222 080 356</p>
+</a>
+                <a href="mailto:geral@saberefacil.pt">
+                    <p>geral@saberefacil.pt</p>
+                </a>
+<a href="https://www.google.com/maps/place/Saber+%C3%A9+F%C3%A1cil/@41.1806997,-8.6875627,657m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd246fd37d0e77bf:0xa7bc36bcd8bee598!8m2!3d41.1806997!4d-8.6875627!16s%2Fg%2F11gxmh5c6j?entry=ttu&g_ep=EgoyMDI2MDYyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+                <p>Rua D.João I, nº123 4450-161 </p>
+</a>
+                <br>
 
-            <p>
-                Formação profissional para desenvolver o teu futuro.
-            </p>
+                <h3>Horários</h3>
 
-            <p>
-                © 2026 Saber é Fácil. Todos os direitos reservados.
-            </p>
+                <p>Segunda a Sexta</p>
+
+                <p>09:00 - 18:00</p>
+
+            </div>
+
+            <div class="footer-col center">
+
+                <img src="images/logo.png" alt="Logo" class="footer-logo">
+
+                <div class="socials">
+
+                    <a href="https://www.facebook.com/p/Saber-%C3%A9-F%C3%A1cil-100064036533442/" target="_blank">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/sef_formacao?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/company/saber-%C3%A9-f%C3%A1cil/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Links Úteis</h3>
+                <a href="index.html">Início</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="#">Pré-inscrição</a>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Enviar Mensagem</h3>
+
+                <form class="footer-form">
+
+                    <input type="text" placeholder="Nome">
+
+                    <input type="email" placeholder="Email">
+
+                    <textarea placeholder="Mensagem"></textarea>
+
+                    <button type="submit">
+
+                        Enviar
+
+                    </button>
+
+                </form>
+
+            </div>
 
         </div>
 
     </footer>
-
     <script src="js/script.js"></script>
-
 </body>
 
 </html>
