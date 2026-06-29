@@ -21,3 +21,152 @@
     background-size:cover;
     background-position:center;
 }
+.pre-inscricao{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+.pre-left{
+
+    width:60%;
+
+    position:relative;
+
+    background:url("../images/pre.jpg") center/cover;
+
+}
+
+.pre-left .overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+}
+
+.pre-text{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    color:white;
+
+    text-align:center;
+
+    width:80%;
+
+}
+
+.pre-text h1{
+
+    font-size:80px;
+
+    margin-bottom:30px;
+
+}
+
+.pre-text p{
+
+    font-size:28px;
+
+    line-height:1.6;
+
+}
+
+.pre-right{
+
+    width:40%;
+
+    background:#f8fafc;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:60px;
+
+}
+
+.pre-right form{
+
+    width:100%;
+
+    max-width:450px;
+
+    background:white;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+
+}
+
+.pre-right h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:40px;
+
+}
+
+.pre-right label{
+
+    display:block;
+
+    margin:20px 0 10px;
+
+    font-weight:700;
+
+}
+
+.pre-right input{
+
+    width:100%;
+
+    padding:18px;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    font-size:17px;
+
+}
+
+.pre-right button{
+
+    width:100%;
+
+    margin-top:35px;
+
+    padding:18px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
